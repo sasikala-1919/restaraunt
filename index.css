@@ -1,0 +1,303 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nav{
+    height: 80px;
+    width: 99%;
+    background-color: rgba(0,0,0,1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 60px;
+    animation: navDown 1s ease;
+}
+@keyframes navDown{
+    from{
+        opacity:0;
+        transform:translateY(-80px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+.logo{
+    display: flex;
+    align-items: center;
+}
+
+.logo1{
+    width: 90px;
+    margin-right: 10px;
+     transition:.5s;
+     cursor: pointer;
+}
+.logo1:hover{
+    transform: scale(1.2) translate(50%,70%);
+}
+h2{
+    color: white;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+     animation:fadeLeft 1.5s ease;
+   
+}
+h2:hover{
+
+    color:chocolate;
+    letter-spacing:1px;
+
+}
+@keyframes fadeLeft{
+    from{
+        opacity:0;
+        transform:translateX(-50px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+.navbar{
+    padding: 0;
+    margin: 0;
+    display: flex;
+  
+   
+}
+a{
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    margin-left: 35px;
+   padding-bottom:8px;
+   
+}
+a:hover,
+a:active{
+     transform: scale(1.2);
+     color: yellow;
+    border-bottom: 2px solid gold;
+    
+}
+.content{
+    position: absolute;
+    color: yellow;
+    top: 180px;
+    left: 70px;
+   max-width: 550px;
+    animation:contentZoom 1.5s ease;
+    
+}
+@keyframes contentZoom{
+    from{
+        opacity:0;
+        transform:scale(.8);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+#two{
+    color: white;
+    font-size: 40px;
+   
+}
+#three{
+    line-height: 25px;
+     font-size: 65px;
+     font-weight: bold;
+     line-height: 70px;
+}
+pre{
+    color: white;
+    line-height: 30px;
+    font-size: 18px;
+    font-family:georgia,serif;
+    animation:fadeText 2s ease;
+}
+@keyframes fadeText{
+    from{
+        opacity:0;
+    }
+    to{
+        opacity:1;
+    }
+}
+.button{
+    padding: 15px 20px;
+    margin-left: 30px;
+    margin-top: 40px;
+    background-color:rgba(255,218,0,0.8);
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 2s;
+     cursor:pointer;
+     transition:.4s;
+}
+.button:hover{
+
+    background:white;
+    color:black;
+
+    transform:
+    translateY(-6px)
+    scale(1.05);
+
+}
+.button{
+
+    animation:float 2s infinite ease-in-out;
+
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(8px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+.card{
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+.card:hover{
+
+    transform:
+    translateY(-12px);
+
+}
+body{
+
+    animation:bg 8s infinite alternate;
+
+}
+
+@keyframes bg{
+
+    from{
+        background:#000;
+    }
+
+    to{
+        background:#1a1a1a;
+    }
+
+}
+
+.footer{
+
+    background:#0b0b0b;
+    color:white;
+    padding:50px 10%;
+    border-top:3px solid gold;
+
+}
+
+.footer-container{
+
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:40px;
+
+}
+
+.footer-box{
+    width:220px;
+
+}
+
+.footer-box h2{
+    color:gold;
+    margin-bottom:15px;
+    font-size:32px;
+
+}
+
+.footer-box h3{
+    color:gold;
+    margin-bottom:20px;
+    font-size:24px;
+
+}
+
+.footer-box p{
+    color:#ddd;
+    line-height:28px;
+    font-size:17px;
+}
+
+.footer-box a{
+    display:block;
+    color:#ddd;
+    text-decoration:none;
+    margin-bottom:12px;
+    transition:.3s;
+
+}
+
+.footer-box a:hover{
+    color:gold;
+    padding-left:8px;
+
+}
+
+.social{
+
+    margin-top:20px;
+
+}
+
+.social a{
+
+    display:inline-block;
+    width:40px;
+    height:40px;
+    line-height:40px;
+    text-align:center;
+    background:#222;
+    border:2px solid gold;
+    border-radius:50%;
+    margin-right:10px;
+    color:gold;
+    font-size:20px;
+    transition:.3s;
+
+}
+
+.social a:hover{
+
+    background:gold;
+    color:black;
+    transform:scale(1.1);
+
+}
+
+hr{
+    margin:35px 0;
+    border:1px solid #444;
+
+}
+
+.copyright{
+    text-align:center;
+    color:#aaa;
+    font-size:16px;
+
+}

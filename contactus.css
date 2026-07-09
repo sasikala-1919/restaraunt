@@ -1,0 +1,300 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nav{
+    height: 80px;
+    width: 99%;
+    background-color: rgba(0,0,0,1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 60px;
+    animation: navDown 1s ease;
+}
+@keyframes navDown{
+    from{
+        opacity:0;
+        transform:translateY(-80px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+.logo{
+    display: flex;
+    align-items: center;
+}
+
+.logo1{
+    width: 90px;
+    margin-right: 10px;
+     transition:.5s;
+     cursor: pointer;
+}
+.logo1:hover{
+    transform: scale(1.2) translate(50%,70%);
+}
+h2{
+    color: white;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+     animation:fadeLeft 1.5s ease;
+   
+}
+h2:hover{
+
+    color:chocolate;
+    letter-spacing:1px;
+
+}
+@keyframes fadeLeft{
+    from{
+        opacity:0;
+        transform:translateX(-50px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+.navbar{
+    padding: 0;
+    margin: 0;
+    display: flex;
+  
+   
+}
+a{
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    margin-left: 35px;
+   padding-bottom:8px;
+   
+}
+a:hover,
+a:active{
+     transform: scale(1.2);
+     color: yellow;
+    border-bottom: 2px solid gold;
+    
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f8f8f8;
+}
+.contact-section{
+    width: 85%;
+    margin: 40px auto;
+    background-color: white;
+    padding: 40px; 
+    border-radius: 12px; 
+    animation: fadeUp 1s ease;
+
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+.contact-section h1{
+    text-align: center;
+    font-size: 38px;
+    color:black;
+    transition:.4s;
+}
+.contact-section h1:hover{
+    color:goldenrod;
+    transform:scale(1.05);
+}
+.underline{
+    width: 200px;
+    height: 3px;
+    background-color: goldenrod;
+    margin: 12px auto 35px;
+}
+.contact-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+.item {
+    display: flex;
+    margin-bottom: 30px;
+     transition:0.4s;
+}
+.item:hover{
+    background:#fff8e6;
+    transform:translateX(10px);
+}
+.item i{
+    font-size: 28px;
+    color: goldenrod;
+    margin-right: 20px;
+    margin-top: 5px;
+     transition:.5s;
+}
+
+
+.item:hover i{
+    transform:rotate(360deg) scale(1.2);
+}
+.item h3{
+    margin-bottom: 8px;
+    color: black;
+}
+.item p{
+    color: #555;
+    line-height: 24px;
+}
+.social i{
+    margin-right: 12px;
+    font-size: 22px;
+    cursor: pointer;transition: 0.3s;
+}
+.social i:hover{
+    transform: scale(1.2);
+}
+.fa-facebook{
+    color: #1877f2;
+}
+.fa-instagram{
+    color: #E1306C;
+}
+.fa-twitter{
+    color: #1DA1F2;
+}
+.fa-youtube{
+    color: red;
+}
+.map{
+    width: 60%;
+}
+.map iframe{
+    width: 100%;
+    height: 350px;
+    border: none;
+    border-radius: 10px;
+    position: relative;
+    right: 80px;
+    transition:.5s;
+}
+.map iframe:hover{
+    transform:scale(1.03);
+}
+
+
+
+.footer{
+
+    background:#0b0b0b;
+    color:white;
+    padding:50px 10%;
+    border-top:3px solid gold;
+
+}
+
+.footer-container{
+
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:40px;
+
+}
+
+.footer-box{
+    width:220px;
+
+}
+
+.footer-box h2{
+    color:gold;
+    margin-bottom:15px;
+    font-size:32px;
+
+}
+
+.footer-box h3{
+    color:gold;
+    margin-bottom:20px;
+    font-size:24px;
+
+}
+
+.footer-box p{
+    color:#ddd;
+    line-height:28px;
+    font-size:17px;
+}
+
+.footer-box a{
+    display:block;
+    color:#ddd;
+    text-decoration:none;
+    margin-bottom:12px;
+    transition:.3s;
+
+}
+
+.footer-box a:hover{
+    color:gold;
+    padding-left:8px;
+
+}
+
+.social{
+
+    margin-top:20px;
+
+}
+
+.social a{
+
+    display:inline-block;
+    width:40px;
+    height:40px;
+    line-height:40px;
+    text-align:center;
+    background:#222;
+    border:2px solid gold;
+    border-radius:50%;
+    margin-right:10px;
+    color:gold;
+    font-size:20px;
+    transition:.3s;
+
+}
+
+.social a:hover{
+
+    background:gold;
+    color:black;
+    transform:scale(1.1);
+
+}
+
+hr{
+    margin:35px 0;
+    border:1px solid #444;
+
+}
+
+.copyright{
+    text-align:center;
+    color:#aaa;
+    font-size:16px;
+
+}

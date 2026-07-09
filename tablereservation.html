@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table Reservation</title>
+    <link rel="stylesheet" href="tablereservation.css">
+</head>
+
+<body>
+    <header>
+        <nav class="nav">
+            <div class="logo">
+                <img src="./SKlogo.jpeg" alt="" class="logo1">
+                <h2>SK Restaurant</h2>
+            </div>
+            <div class="navbar">
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="menu.html">MENU</a>
+            <a href="gallery.html">GALLERY</a>
+            <a href="tablereservation.html">RESERVATION TABLE</a>
+            <a href="contactus.html">CONTACT US</a>
+            </div>
+        </nav>
+    </header>
+    
+    <div class="Reservation">
+    <h1>Table Reservation</h1>
+    <div class="line"></div>
+    <form action="">
+        <div class="rows">
+            <div class="input-box">
+                <label for="name">Full Name</label>
+                <input type="text" placeholder="Enter your name" required>
+            </div>
+            <div  class="input-box">
+                <label for="name">Mobile Number</label>
+                <input type="tel" placeholder="Enter your mobile number" required>
+            </div>
+        </div>
+        <div class="rows">
+            <div  class="input-box">
+                <label for="Email">Email Address</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+            <div  class="input-box">
+                <label for="date">Date</label>
+                <input type="date" required>
+            </div>
+        </div>
+        <div class="row">
+            <div  class="input-box">
+                <label for="Time">Time</label>
+                <input type="time" required>
+            </div>
+            <div  class="input-box">
+                <label for="persons">Number of Persons</label>
+                <select name="Number" id="Persons" required>
+                    <option value="" disabled selected>Select</option>
+                    <option value="1">1 person</option>
+                    <option value="2">2 person</option>
+                    <option value="3">3 person</option>
+                    <option value="4">4 person</option>
+                    <option value="5">5 person</option>
+                    <option value="6">more than 5</option>
+                </select>
+
+            </div>
+        </div  class="input-box">
+        <div class="input-box">
+            <label for="">Special Request</label>
+            <textarea rows="5" placeholder="Write your request here..."></textarea>
+        </div>
+        <button type="submit">BOOK NOW</button>
+    </form>
+    </div>
+    <footer></footer>
+</body>
+
+</html>

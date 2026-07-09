@@ -1,0 +1,268 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nav{
+    height: 80px;
+    width: 99%;
+    background-color: rgba(0,0,0,1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 60px;
+    animation: navDown 1s ease;
+}
+@keyframes navDown{
+    from{
+        opacity:0;
+        transform:translateY(-80px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+.logo{
+    display: flex;
+    align-items: center;
+}
+
+.logo1{
+    width: 90px;
+    margin-right: 10px;
+     transition:.5s;
+}
+.logo1:hover{
+    transform: scale(1.2) translate(50%,70%);
+}
+h2{
+    color: white;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+     animation:fadeLeft 1.5s ease;
+   
+}
+h2:hover{
+
+    color:chocolate;
+    letter-spacing:1px;
+
+}
+@keyframes fadeLeft{
+    from{
+        opacity:0;
+        transform:translateX(-50px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+.navbar{
+    padding: 0;
+    margin: 0;
+    display: flex;
+  
+   
+}
+a{
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    margin-left: 35px;
+   padding-bottom:8px;
+   
+}
+a:hover,
+a:active{
+     transform: scale(1.2);
+     color: yellow;
+    border-bottom: 2px solid gold;
+    
+}
+.nav{
+    height: 80px;
+    width: 99%;
+    background-color: rgba(0,0,0,1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 60px;
+    animation: navDown 1s ease;
+}
+@keyframes navDown{
+    from{
+        opacity:0;
+        transform:translateY(-80px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+.logo{
+    display: flex;
+    align-items: center;
+}
+
+.logo1{
+    width: 90px;
+    margin-right: 10px;
+     transition:.5s;
+}
+.logo1:hover{
+    transform: scale(1.2) translate(50%,70%);
+}
+h2{
+    color: white;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+     animation:fadeLeft 1.5s ease;
+   
+}
+
+@keyframes fadeLeft{
+    from{
+        opacity:0;
+        transform:translateX(-50px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+.navbar{
+    padding: 0;
+    margin: 0;
+    display: flex;
+  
+   
+}
+a{
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    margin-left: 35px;
+   padding-bottom:8px;
+   
+}
+a:hover,
+a:active{
+     transform: scale(1.2);
+     color: yellow;
+    border-bottom: 2px solid gold;
+    
+}
+body{
+    background: #f8f8f8;
+}
+.Reservation{
+    width: 80%;
+    margin: 40px auto;
+    background: #fff;
+    padding:40px;
+    border-radius: 10px;
+    animation: fadeUp 1s ease;
+}
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+h1{
+    text-align: center;
+    font-size: 38px;
+     animation: slideDown 1s ease;
+}
+@keyframes slideDown{
+    from{
+        opacity:0;
+        transform:translateY(-40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+.line{
+    width: 250px;
+    height: 3px;
+    background: goldenrod;
+    margin: 0 auto 35px;
+     animation: growLine 1.2s ease;
+}
+@keyframes growLine{
+    from{
+        width:0;
+    }
+    to{
+        width:250px;
+    }
+}
+.row{
+    display: flex;
+    gap:30px;
+    margin-bottom: 20px;
+}
+    
+.input-box{
+    flex:1;
+    display: flex;
+    flex-direction: column;
+   
+}
+  
+label{
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+    
+input,select,textarea{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+     transition: 0.3s;
+}
+input:hover,
+select:hover,
+textarea:hover{
+    border-color: goldenrod;
+   
+}
+input:focus,
+select:focus,
+textarea:focus{
+    outline: none;
+    border-color: goldenrod;
+}
+textarea{
+    resize: none;
+   margin-top: 8px;
+} 
+button{
+    display: block;
+    margin: 30px auto 0;
+    background: #d8a11d;
+    color: white;
+    border: none;
+    padding: 14px 40px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.4s;
+     transform: scale(1.08);
+}
+button:hover{
+    background: #b8860b;
+}
